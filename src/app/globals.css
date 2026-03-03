@@ -2,26 +2,86 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ─── Satoshi Font — self-hosted for performance and offline reliability ─── */
+/* font-display: swap prevents invisible text while the font loads */
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ─── CSS Variable — makes the font available to Tailwind's font-sans stack ─── */
+:root {
+  --font-satoshi: 'Satoshi', system-ui, sans-serif;
+}
+
+/* ─── Base Styles ─── */
+html {
+  /* Smooth scrolling for in-page anchor navigation (e.g., clicking nav links) */
+  scroll-behavior: smooth;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FAFAFA; /* off-white base */
+  color: #111827;            /* dark ink for readability */
+  -webkit-font-smoothing: antialiased;  /* smoother text on macOS/iOS */
+  -moz-osx-font-smoothing: grayscale;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+/* ─── Prose Styles — applied to rendered Markdown content on project pages ─── */
+@layer components {
+  .prose-custom h2 {
+    @apply text-2xl font-bold mt-8 mb-3 text-ink;
+  }
+  .prose-custom h3 {
+    @apply text-xl font-semibold mt-6 mb-2 text-ink;
+  }
+  .prose-custom p {
+    @apply text-base leading-relaxed text-gray-700 mb-4;
+  }
+  .prose-custom ul {
+    @apply list-disc list-inside space-y-1 text-gray-700 mb-4;
+  }
+  .prose-custom ol {
+    @apply list-decimal list-inside space-y-1 text-gray-700 mb-4;
+  }
+  .prose-custom code {
+    @apply bg-gray-100 text-sm px-1.5 py-0.5 rounded font-mono;
+  }
+  .prose-custom pre {
+    @apply bg-gray-900 text-gray-100 rounded-lg p-4 overflow-x-auto mb-4;
+  }
+  .prose-custom a {
+    @apply text-accent underline hover:opacity-80 transition-opacity;
+  }
+  .prose-custom strong {
+    @apply font-semibold text-ink;
   }
 }
