@@ -2,7 +2,7 @@
 title: "Semiconductor Demand Forecasting"
 slug: "semiconductor-forecasting"
 summary: "A time-series forecasting system that predicts chip demand volatility across a global supply chain, achieving a 15% improvement in forecast accuracy and projecting $200k in annual carrying cost reduction."
-coverImage: "/images/projects/semiconductor-forecasting.webp"
+coverImage: "/images/projects/semiconductor-forecasting.jpg"
 tags: ["Python", "Prophet", "GCP", "BigQuery", "ETL", "Supply Chain", "Time-Series"]
 date: "2024-11"
 featured: true

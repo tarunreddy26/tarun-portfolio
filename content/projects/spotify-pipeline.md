@@ -2,7 +2,7 @@
 title: "Spotify Data Pipeline & Market Trend Analysis"
 slug: "spotify-pipeline"
 summary: "An automated ETL pipeline that extracts high-volume streaming data from the Spotify API, processes it for trend analysis, and maintains 100% data integrity for downstream visualization."
-coverImage: "/images/projects/spotify-pipeline.webp"
+coverImage: "/images/projects/spotify-pipeline.jpg"
 tags: ["Python", "GCP", "Spotify API", "ETL", "Pandas", "Data Engineering", "REST API"]
 date: "2024-08"
 featured: false

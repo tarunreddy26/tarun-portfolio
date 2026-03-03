@@ -2,7 +2,7 @@
 title: "Predictive Credit Risk Modeling"
 slug: "credit-risk-modeling"
 summary: "A machine learning credit risk assessment tool that predicts loan default probability with 92% accuracy across 50,000+ records, giving senior stakeholders real-time portfolio health insights."
-coverImage: "/images/projects/credit-risk-modeling.webp"
+coverImage: "/images/projects/credit-risk-modeling.jpg"
 tags: ["Python", "Scikit-learn", "Pandas", "NumPy", "Power BI", "SQL", "Machine Learning"]
 date: "2025-03"
 featured: true

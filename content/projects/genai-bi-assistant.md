@@ -2,7 +2,7 @@
 title: "Generative AI BI Assistant"
 slug: "genai-bi-assistant"
 summary: "A RAG-powered BI assistant that lets non-technical stakeholders query SQL databases using plain English, eliminating 15+ hours of manual reporting every week."
-coverImage: "/images/projects/genai-bi-assistant.webp"
+coverImage: "/images/projects/genai-bi-assistant.jpg"
 tags: ["Python", "LangChain", "OpenAI API", "RAG", "Docker", "GCP", "SQL"]
 date: "2025-06"
 featured: true
