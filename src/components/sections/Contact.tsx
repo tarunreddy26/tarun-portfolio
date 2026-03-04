@@ -39,7 +39,7 @@ export default function Contact() {
               <div className="flex items-center gap-4">
                 {/* LinkedIn */}
                 <a
-                  href="https://linkedin.com/in/tarunreddyalla"
+                  href="https://www.linkedin.com/in/tarun-reddy-alla-6a50a41a8"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn profile"

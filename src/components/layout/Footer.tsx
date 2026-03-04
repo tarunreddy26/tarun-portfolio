@@ -14,7 +14,7 @@ const LINKS = [
   },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/in/tarunreddyalla", // Update if your URL differs
+    href: "https://www.linkedin.com/in/tarun-reddy-alla-6a50a41a8",
     icon: FaLinkedin,
   },
   {
