@@ -79,11 +79,11 @@ export default function Experience() {
                     {/* ── Card Header ── */}
                     <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
                       <div>
-                        {/* Role title */}
-                        <h3 className="text-xl font-bold text-ink">{exp.role}</h3>
+                        {/* Role title — large, bold, ink colored */}
+                        <h3 className="text-2xl font-black text-ink tracking-tight">{exp.role}</h3>
 
-                        {/* Company name with optional link */}
-                        <p className="text-accent font-semibold text-base mt-0.5">
+                        {/* Company name — large emerald, stands out clearly */}
+                        <p className="text-2xl font-black text-accent tracking-tight mt-0.5">
                           {exp.link ? (
                             <a
                               href={exp.link}
