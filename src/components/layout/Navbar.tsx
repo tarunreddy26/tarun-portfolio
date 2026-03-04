@@ -5,6 +5,7 @@ import Link from "next/link";
 
 // Navigation links — href uses anchor IDs that map to section `id` attributes on the home page
 const NAV_LINKS = [
+  { label: "Experience", href: "#experience" },
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },

@@ -4,6 +4,7 @@
 // This is a Server Component — no "use client" needed at the page level.
 
 import Hero from "@/components/sections/Hero";
+import Experience from "@/components/sections/Experience";
 import About from "@/components/sections/About";
 import Skills from "@/components/sections/Skills";
 import Projects from "@/components/sections/Projects";
@@ -14,6 +15,9 @@ export default function Home() {
     <>
       {/* Hero — always first, no section ID needed (it's the top of the page) */}
       <Hero />
+
+      {/* Experience — shown early so recruiters see founder roles immediately */}
+      <Experience />
 
       {/* About — bio, education, work authorization */}
       <About />
